@@ -26,6 +26,9 @@ pnpm run build
 pnpm run start
 ```
 
+The site is statically exported to `out/`; `pnpm run start` serves that directory
+locally for preview.
+
 The GitHub Actions workflow in `.github/workflows/deploy.yml` builds and deploys the
 static site to GitHub Pages. In the repository settings, choose **Pages > Build and
 deployment > Source > GitHub Actions**.
@@ -177,6 +180,38 @@ catalog at `/teaching`; it does not copy or rebuild the child website.
 
 For a quick local check, run `pnpm run update-teaching-sites` and inspect
 `public/search-data/teaching-sites.json`.
+
+## Promote a group resource
+
+Group resources remain in their own repositories. The main site displays a catalog
+at `/ressources`; each card links to the resource website when configured and includes
+links to its source repository and any related resources.
+
+### Add a repository
+
+1. Add an entry to `groupReleaseRepositories` in `settings/group-releases.ts` with
+   its owner, repository name, fallback title and description, and optional public
+   website URL. Add `links` entries with a `label` and `url` for preprints or other
+   related resources; these appear as linkouts alongside the repository link.
+2. Add `.github/site.json` to the release repository:
+
+   ```json
+   {
+     "title": "My tool",
+     "description": "A short public description of the release.",
+     "url": "https://ai4health-daisy-lig.github.io/MyTool/"
+   }
+   ```
+
+   The deployment uses the repository manifest when available, with the configured
+   title, description, and URL as fallback metadata.
+3. Run `pnpm run update-group-releases` to refresh
+   `public/search-data/group-releases.json` locally.
+
+The deployment workflow refreshes this catalog automatically. To trigger an update
+when a release repository's metadata changes, add a repository-dispatch workflow
+using the `group-release-updated` event type and the same
+`MAIN_SITE_DISPATCH_TOKEN` setup described for teaching websites above.
 
 ---
 ## Customization

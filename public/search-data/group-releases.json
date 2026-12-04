@@ -1,0 +1,20 @@
+[
+  {
+    "title": "bib2hal",
+    "description": "Bring as a batch your (old) publication list into HAL from a BibTeX file, with a review step before anything is submitted.",
+    "url": "https://ai4health-daisy-lig.github.io/bib2hal/",
+    "links": [],
+    "github": "https://github.com/AI4Health-DAISY-LIG/bib2hal"
+  },
+  {
+    "title": "BiomedCAT: Biomedical Context Analysis Tool for Supporting Mechanistic Hypothesis Generation via User-defined Contextual Subgraph Extraction",
+    "description": "Researchers formulate mechanistic hypotheses in slides and figures long before they write them as text, yet knowledge-graph (KG) tools expect a query in the vocabulary of the graph. We present BiomedCAT, an open-source workflow that turns…",
+    "links": [
+      {
+        "label": "Read the preprint on bioRxiv",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.11.11.766070v1"
+      }
+    ],
+    "github": "https://github.com/AI4Health-DAISY-LIG/BiomedCAT"
+  }
+]
