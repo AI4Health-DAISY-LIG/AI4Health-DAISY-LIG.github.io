@@ -1,11 +1,11 @@
 ---
 section: openings
-title: "Position title"
+title: "Interested in joining our team?"
 date: "YYYY-MM-DD"
 venue: "Grenoble, France"
-description: "Short public description of the opportunity."
+description: "Prospective junior researchers"
 ---
 
 ## Details
 
-Add the role, supervisor, deadline, application instructions, and public application link.
+You'd like to work in our team? You are always welcome in our open meetings to see how we work and discuss! 

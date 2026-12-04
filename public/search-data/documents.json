@@ -150,6 +150,46 @@
     }
   },
   {
+    "slug": "/group-meetings",
+    "title": "Group meetings",
+    "description": "The rhythm of seminars, reading groups, and project conversations within AI4Health@DAISY.",
+    "content": "## Meeting rhythm\n\nAI4Health@DAISY will take place on Tuesdays 10am-11am in room 304 at LIG in IMAG building (a meeting link will be provided for an hybrid meeting).\r\nThis is a time to present where you are at, request feedbacks from others, collaborate, and share.\n\n## Last sessions\n",
+    "_searchMeta": {
+      "cleanContent": "meeting rhythm ai4health daisy will take place on tuesdays 10am-11am in room 304 at lig in imag building a meeting link will be provided for an hybrid meeting this is a time to present where you are at request feedbacks from others collaborate and share last sessions",
+      "headings": [
+        "Meeting rhythm",
+        "Last sessions"
+      ],
+      "keywords": [
+        "group meetings",
+        "reading group",
+        "seminars",
+        "Meeting rhythm",
+        "Last sessions"
+      ]
+    }
+  },
+  {
+    "slug": "/main",
+    "title": "AI4Health group @DAISY, LIGLAB",
+    "description": "Our research and teaching within the DAISY team at LIG, Grenoble, FR.",
+    "content": "## Advancing Systems Biology through End-to-End Artificial Intelligence\n\nOur group develops sophisticated learning architectures to bridge the gap between raw biological data and mechanistic understanding. We specialize in building robust, end-to-end frameworks—from Bayesian inference to reinforcement learning—designed to decode the multi-scale complexity of biological systems.\n\n* *Data Representation* : Knowledge graphs, ontologies, and relational databases.\n* *Advanced Modeling* : Structural learning, statistical modeling, and AI-assisted discovery.\n* *Engineering Excellence* : Optimized APIs and high-performance computing pipelines.\n\n*Our scientific engagement* : Open Science • Reproducibility • Explainable AI • Co-design\n\n***\n\n<script src=\"https://static.elfsight.com/platform/platform.js\" async />\n\n<div class=\"elfsight-app-bd5c0e76-24c5-48a2-8b69-476725a54eb4\" data-elfsight-app-lazy />\n",
+    "_searchMeta": {
+      "cleanContent": "advancing systems biology through end-to-end artificial intelligence our group develops sophisticated learning architectures to bridge the gap between raw biological data and mechanistic understanding we specialize in building robust end-to-end frameworks from bayesian inference to reinforcement learning designed to decode the multi-scale complexity of biological systems data representation : knowledge graphs ontologies and relational databases advanced modeling : structural learning statistical modeling and ai-assisted discovery engineering excellence : optimized apis and high-performance computing pipelines our scientific engagement : open science reproducibility explainable ai co-design script src https: static elfsight com platform platform js async div class elfsight-app-bd5c0e76-24c5-48a2-8b69-476725a54eb4 data-elfsight-app-lazy",
+      "headings": [
+        "Advancing Systems Biology through End-to-End Artificial Intelligence"
+      ],
+      "keywords": [
+        "open science",
+        "reproducibility",
+        "explainability",
+        "co-design",
+        "AI4Health@DAISY",
+        "Advancing Systems Biology through End-to-End Artificial Intelligence"
+      ]
+    }
+  },
+  {
     "slug": "/markdown/cards",
     "title": "Cards",
     "description": "Explore and implement various card styles, including small, large and image cards.",
@@ -367,20 +407,23 @@
     }
   },
   {
-    "slug": "/navigation",
-    "title": "Navigation",
-    "description": "How to build our your documents menu and navigations.",
-    "content": "",
+    "slug": "/openings",
+    "title": "Openings",
+    "description": "Open positions, internships, and collaboration opportunities.",
+    "content": "## Current opportunities\n\nAdd a short description, supervisor, location, deadline, and application link for each open position.\n\n## How to apply\n\nDescribe the materials you would like candidates to submit and the expected timeline.\n",
     "_searchMeta": {
-      "cleanContent": "",
-      "headings": [],
+      "cleanContent": "current opportunities add a short description supervisor location deadline and application link for each open position how to apply describe the materials you would like candidates to submit and the expected timeline",
+      "headings": [
+        "Current opportunities",
+        "How to apply"
+      ],
       "keywords": [
-        "navigation",
-        "sidebar",
-        "menus",
-        "mdx",
-        "nextjs",
-        "documents"
+        "openings",
+        "positions",
+        "PhD",
+        "internships",
+        "Current opportunities",
+        "How to apply"
       ]
     }
   },
@@ -480,6 +523,32 @@
         "Blockquotes",
         "Code Examples with switch",
         "Conclusion"
+      ]
+    }
+  },
+  {
+    "slug": "/talks",
+    "title": "Talks",
+    "description": "Invited talks, seminars, and public presentations from AI4Health@DAISY.",
+    "content": "## Upcoming talks\n\nAdd each event here with its date, venue, title, and registration or recording link.\n\n## Diversity in the Human Brain\n\n**15 June 2026** - OHBM satellite event, *Brain Mappers of Tomorrow*, France.\n\n### Laterality in Language: diversity in the human brain\n\nWe all look different on the outside, but what does diversity look like on the inside?\n\n## Health Data Integration and Exploitation in imaging\n\n**30 March 2026** - Connecting Expertise Webinar on Imaging Data and Population Data Science,\r\nSwansea University, UK / France, remote.\n\n### Empowering Clinical Decision-Making through Multiscale AI\n\n## Previous talks\n\nAdd past talks here as they happen. Keep the abstract short and link to the public recording or slides when available.\n",
+    "_searchMeta": {
+      "cleanContent": "upcoming talks add each event here with its date venue title and registration or recording link diversity in the human brain 15 june 2026 - ohbm satellite event brain mappers of tomorrow france laterality in language: diversity in the human brain we all look different on the outside but what does diversity look like on the inside health data integration and exploitation in imaging 30 march 2026 - connecting expertise webinar on imaging data and population data science swansea university uk france remote empowering clinical decision-making through multiscale ai previous talks add past talks here as they happen keep the abstract short and link to the public recording or slides when available",
+      "headings": [
+        "Upcoming talks",
+        "Diversity in the Human Brain",
+        "Health Data Integration and Exploitation in imaging",
+        "Previous talks"
+      ],
+      "keywords": [
+        "talks",
+        "seminars",
+        "AI for health",
+        "Upcoming talks",
+        "Diversity in the Human Brain",
+        "Health Data Integration and Exploitation in imaging",
+        "Previous talks",
+        "15 June 2026",
+        "30 March 2026"
       ]
     }
   }
